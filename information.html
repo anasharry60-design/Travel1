@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information - L & E Travels</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232c3e50'/><text x='50' y='55' font-family='Arial, sans-serif' font-size='28' font-weight='bold' fill='white' text-anchor='middle'>L&amp;E</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232c3e50'/><text x='50' y='55' font-family='Arial, sans-serif' font-size='28' font-weight='bold' fill='white' text-anchor='middle'>L&amp;E</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>L & E Travels</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="information.html" class="nav-link active">Information</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Travel Information & Resources</h1>
+            <p>Everything you need to plan your perfect getaway</p>
+        </div>
+    </section>
+
+    <!-- Process Steps -->
+    <section class="process-detailed">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Step 1: Consultation</h3>
+                    <p>Book your 15-minute Calendly consultation to discuss your trip vision, my services, and fees.</p>
+                    <a href="https://calendly.com/letravelsllc/15min" target="_blank" class="process-link">Book Now</a>
+                </div>
+                
+                <div class="process-card">
+                    <div class="process-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Step 2: Planning Form</h3>
+                    <p>Complete our vacation planning form to collect details and contact information. Invoice for planning and research fee sent.</p>
+                    <a href="#planning-form" class="process-link">Get Started</a>
+                </div>
+                
+                <div class="process-card">
+                    <div class="process-icon">
+                        <i class="fas fa-quote"></i>
+                    </div>
+                    <h3>Step 3: Custom Quotes</h3>
+                    <p>Receive personalized quotes and customize your vacation to your liking and preferences.</p>
+                </div>
+                
+                <div class="process-card">
+                    <div class="process-icon">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                    <h3>Step 4: Let's Go!</h3>
+                    <p>Book the trip! We handle all the details from there so you can relax and enjoy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planning Forms -->
+    <section class="forms-section" id="planning-form">
+        <div class="container">
+            <h2 class="section-title">Planning Forms</h2>
+            <div class="forms-grid">
+                <div class="form-card">
+                    <div class="form-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Travel Authorization Form</h3>
+                    <p>Complete this form to authorize travel planning services.</p>
+                    <button class="form-button" onclick="openModal('travel-auth')">Open Form</button>
+                </div>
+                
+                <div class="form-card">
+                    <div class="form-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Planning Form</h3>
+                    <p>For group trips, special deals, or organizational travel.</p>
+                    <button class="form-button" onclick="openModal('group-planning')">Open Form</button>
+                </div>
+                
+                <div class="form-card">
+                    <div class="form-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Special Offers</h3>
+                    <p>Enter our raffle or discover special deals and contests.</p>
+                    <button class="form-button" onclick="openModal('special-offers')">View Offers</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="destinations-section">
+        <div class="container">
+            <h2 class="section-title">Popular Vacation Destinations</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="images/yen1 (7).jpg" alt="Caribbean">
+                    <div class="destination-info">
+                        <h3>Caribbean</h3>
+                        <p>Luxury all-inclusive resorts and crystal-clear waters</p>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <img src="images/yen1 (1).jpg" alt="Maldives">
+                    <div class="destination-info">
+                        <h3>Maldives</h3>
+                        <p>Overwater villas and pristine beaches</p>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <img src="images/yen1 (2).jpg" alt="Europe">
+                    <div class="destination-info">
+                        <h3>Europe</h3>
+                        <p>Cultural experiences and luxury accommodations</p>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <img src="images/yen1 (3).jpg" alt="Dubai">
+                    <div class="destination-info">
+                        <h3>Dubai</h3>
+                        <p>Ultra-modern luxury and desert adventures</p>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <img src="images/yen1 (4).jpg" alt="Bali">
+                    <div class="destination-info">
+                        <h3>Bali</h3>
+                        <p>Tropical paradise and cultural immersion</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliate Links -->
+    <section class="affiliate-section">
+        <div class="container">
+            <h2 class="section-title">Travel Resources</h2>
+            <div class="affiliate-grid">
+                <div class="affiliate-card featured">
+                    <div class="affiliate-logo">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Virgin Voyages</h3>
+                    <p>Premium cruise experiences with luxury amenities</p>
+                    <a href="https://www.virginvoyages.com/book/voyage-planner/find-a-voyage?cabins=1&currencyCode=USD&agentId=238057&agencyId=422&bookingChannel=FMLINK" target="_blank" class="affiliate-link">Book Now</a>
+                </div>
+                
+                <div class="affiliate-card">
+                    <div class="affiliate-logo">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Passport Services</h3>
+                    <p>Get, renew, or replace your passport</p>
+                    <a href="https://travel.state.gov/content/travel/en/passports/need-passport.html" target="_blank" class="affiliate-link">Visit Site</a>
+                </div>
+                
+                <div class="affiliate-card">
+                    <div class="affiliate-logo">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>TSA Precheck</h3>
+                    <p>Expedited airport security screening</p>
+                    <a href="https://www.tsa.gov/precheck" target="_blank" class="affiliate-link">Apply Now</a>
+                </div>
+                
+                <div class="affiliate-card">
+                    <div class="affiliate-logo">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Entry</h3>
+                    <p>Faster international customs clearance</p>
+                    <a href="https://www.cbp.gov/travel/trusted-traveler-programs/global-entry" target="_blank" class="affiliate-link">Apply Now</a>
+                </div>
+                
+                <div class="affiliate-card">
+                    <div class="affiliate-logo">
+                        <i class="fas fa-visa"></i>
+                    </div>
+                    <h3>Visa Information</h3>
+                    <p>Visa requirements for international travel</p>
+                    <a href="https://www.usa.gov/visas-citizens-traveling-abroad" target="_blank" class="affiliate-link">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact -->
+    <section class="quick-contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Ready to Start Planning?</h2>
+                <p>Schedule your 15-minute consultation with Tasha Harper today!</p>
+                <div class="contact-buttons">
+                    <a href="https://calendly.com/letravelsllc/15min" target="_blank" class="cta-button primary">Schedule Consultation</a>
+                    <a href="about.html" class="cta-button secondary">Learn About Tasha</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>L & E Travels</h3>
+                    <p>Luxury travel experiences designed for life's best moments.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Ready to plan your next adventure?</p>
+                    <a href="https://calendly.com/letravelsllc/15min" target="_blank" class="footer-cta">Schedule Consultation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 L & E Travels. All rights reserved. | Designed by Anas-Tech Solution</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Container -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Calendly Widget -->
+    <!-- Calendly badge widget begin -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/letravelsllc/15min', text: 'Schedule time with me', color: '#ff00d5', textColor: '#ffffff', branding: true }); }</script>
+    <!-- Calendly badge widget end -->
+
+    <script src="js/script.js"></script>
+</body>
+</html>

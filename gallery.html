@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - L & E Travels</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232c3e50'/><text x='50' y='55' font-family='Arial, sans-serif' font-size='28' font-weight='bold' fill='white' text-anchor='middle'>L&amp;E</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232c3e50'/><text x='50' y='55' font-family='Arial, sans-serif' font-size='28' font-weight='bold' fill='white' text-anchor='middle'>L&amp;E</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>L & E Travels</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="information.html" class="nav-link">Information</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Travel Gallery</h1>
+            <p>Experience the luxury and celebration through our clients' adventures</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="celebrations">Celebrations</button>
+                <button class="filter-btn" data-filter="groups">Group Travel</button>
+                <button class="filter-btn" data-filter="destinations">Destinations</button>
+                <button class="filter-btn" data-filter="personal">Personal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Client Celebrations -->
+                <div class="gallery-item celebrations" data-category="celebrations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (1).jpg" alt="Celebration">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Luxury Celebration</h3>
+                                <p>Exclusive resort experience</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item celebrations" data-category="celebrations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (2).jpg" alt="Anniversary Trip">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Anniversary Getaway</h3>
+                                <p>Romantic escape</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item celebrations" data-category="celebrations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (3).jpg" alt="Girls Trip">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Girls Weekend</h3>
+                                <p>Beach luxury resort</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group Travel -->
+                <div class="gallery-item groups" data-category="groups">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (4).jpg" alt="Group Travel">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Group Adventure</h3>
+                                <p>Mountain resort getaway</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destinations -->
+                <div class="gallery-item destinations" data-category="destinations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (5).jpg" alt="Destination">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Exotic Destination</h3>
+                                <p>Tropical paradise</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item destinations" data-category="destinations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (6).jpg" alt="Luxury Resort">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Luxury Resort</h3>
+                                <p>5-star accommodation</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item destinations" data-category="destinations">
+                    <div class="gallery-image">
+                        <img src="images/pop1 (7).jpg" alt="Beach Paradise">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Beach Paradise</h3>
+                                <p>Private island resort</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item destinations" data-category="destinations">
+                    <div class="gallery-image">
+                        <img src="images/lon1 (1).jpg" alt="Santorini">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Santorini</h3>
+                                <p>Greek island luxury</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Travel -->
+                <div class="gallery-item personal" data-category="personal">
+                    <div class="gallery-image">
+                        <img src="images/lon1 (2).jpg" alt="Tasha's Travel">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Tasha's Bahamas Adventure</h3>
+                                <p>Where it all began</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item personal" data-category="personal">
+                    <div class="gallery-image">
+                        <img src="images/lon1 (3).jpg" alt="Personal Travel">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>European Exploration</h3>
+                                <p>Cultural immersion trip</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item personal" data-category="personal">
+                    <div class="gallery-image">
+                        <img src="images/lon1 (4).jpg" alt="Travel Inspiration">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Travel Inspiration</h3>
+                                <p>Discovering new horizons</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section class="video-gallery">
+        <div class="container">
+            <h2 class="section-title">Travel Experiences</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/lon1 (5).jpg" alt="Video Thumbnail">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Client Testimonial - Mexico Birthday</h3>
+                    <p>See how we made this 50th birthday unforgettable</p>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/lon1 (6).jpg" alt="Video Thumbnail">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Group Retreat Highlights</h3>
+                    <p>Church group mountain retreat experience</p>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/lon1 (7).jpg" alt="Video Thumbnail">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Luxury Cruise Experience</h3>
+                    <p>Virgin Voyages luxury sailing adventure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready for Your Own Adventure?</h2>
+                <p>Let Tasha Harper create your unforgettable travel experience. Your memories are waiting to be made!</p>
+                <div class="cta-buttons">
+                    <a href="https://calendly.com/letravelsllc/15min" target="_blank" class="cta-button primary">Schedule Consultation</a>
+                    <a href="testimonials.html" class="cta-button secondary">Read Reviews</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>L & E Travels</h3>
+                    <p>Luxury travel experiences designed for life's best moments.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="information.html">Information</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Ready to plan your next adventure?</p>
+                    <a href="https://calendly.com/letravelsllc/15min" target="_blank" class="footer-cta">Schedule Consultation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 L & E Travels. All rights reserved. | Designed by Anas-Tech Solution</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-image" src="" alt="">
+        <div class="lightbox-caption">
+            <h3></h3>
+            <p></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
